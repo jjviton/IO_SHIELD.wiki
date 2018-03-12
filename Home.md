@@ -1,8 +1,9 @@
 ARDUINO IO-SHIELD
 
-![](IO_SHIELD/pictures/IO_UP.jpg)
+![](https://github.com/jjviton/IO_SHIELD/blob/master/pictures/IO_UP.jpg)
 
-![](IO_SHIELD/pictures/IO_UP.jpg)
+
+![](https://github.com/jjviton/IO_SHIELD/blob/master/pictures/IO_side.jpg)
 
 
 Schematics:
